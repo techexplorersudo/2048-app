@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>2048 Game</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>2048</h1>
+      <div class="stats">
+        <div class="score-box">
+          <p class="score-label">Score</p>
+          <p class="score-value" id="score">0</p>
+        </div>
+        <div class="score-box">
+          <p class="score-label">Best</p>
+          <p class="score-value" id="best">0</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="game-info">
+      <p>Join the tiles, get to <strong>2048</strong>!</p>
+      <button class="new-game-btn" id="newGameBtn">New Game</button>
+    </div>
+
+    <div class="game-board" id="gameBoard">
+      <!-- Tiles will be generated here -->
+    </div>
+
+    <div class="controls">
+      <p>Use <strong>Arrow Keys</strong> or <strong>WASD</strong> to move</p>
+      <p id="gameStatus"></p>
+    </div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
